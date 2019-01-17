@@ -6,7 +6,10 @@
    此外还需要一些顺序描述的方法来调整整体状态以及做一些云端记录工作，主要包括以下几个方法:
    * start 返回到 BrowserEmulator 实例，是每个测试用例开始后调用
    * end 返回 void ，结束链式调用
-   * 
+   * then 归属 BaseHelper（线程单例请继承它） ， 是周边实例返回BrowserEmulator 的方法
+   具体实现可以参考下图：
+   
+   ![flow1](https://raw.githubusercontent.com/nowind/staticfile/master/pngWiki2.png)
 ## 各类说明
    * BrowserEmulator增强
    * Action行为集合
