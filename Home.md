@@ -1,7 +1,12 @@
 ## 整体说明
    按照需求，将 BrowserEmulator 进行增强，在Dagger中他是一个webdriver的代理，对外提供具体webdriver实现上不方便的地方，在本项目中,它作为所有周边的派发器，完成切换，支持派发的线程单例包括:
    * db 数据库操作方法集合，支持直接用sql语句操作数据库
-   * action 是一些业务内
+   * action 是一些业务内公共的操作集合
+   * test 进入断言模式
+   此外还需要一些顺序描述的方法来调整整体状态以及做一些云端记录工作，主要包括以下几个方法:
+   * start 返回到 BrowserEmulator 实例，是每个测试用例开始后调用
+   * end 返回 void ，结束链式调用
+   * 
 ## 各类说明
    * BrowserEmulator增强
    * Action行为集合
