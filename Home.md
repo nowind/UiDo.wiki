@@ -10,6 +10,8 @@
    具体实现可以参考下图：
    
    ![flow1](https://raw.githubusercontent.com/nowind/staticfile/master/pngWiki2.png)
+
+   对于 BaseHelper 你可以选择返回this，可以选择返回  BrowserEmulator 实例，对于Action所有方法选择返回BrowserEmulator 实例，因为一般情况下我们不会持续做多个操作集合，而对于Action我们返回this，我们一般会连续做多个断言。
 ## 各类说明
    * BrowserEmulator增强
    * Action行为集合
@@ -17,4 +19,4 @@
    * CapAssert 底层断言（断言增加截图/云端记录）
    * DBHelper 数据库操作
    * UiContext 线程上下文
-   * RemoteLog 云端记录实现
+   /* RemoteLog 云端记录实现 
